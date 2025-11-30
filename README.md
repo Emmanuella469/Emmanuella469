@@ -1,5 +1,5 @@
 ## Hi, I'm SANI EMMANUELLA LARAI👋
-**Data Analytics Enthusiast| Excel | SQL | Power BI**
+**Data Analytics | Excel | SQL | Tableau**
 
 Welcome to my GitHub!
 Explore my collection of data projects, analytical reports, and dashboards 
@@ -7,7 +7,7 @@ Explore my collection of data projects, analytical reports, and dashboards
 ### 🧩My interests
 Data cleaning and visualization,
 Excel and SQL analysis,
-Power BI dashboard development
+Tableau dashboard development
 ### 📬Contact me
 **Email:** saniemmanuella469@gmail.com
 **LinkedIn:**www.linkedin.com/in/emmanuella-sani-300088390
